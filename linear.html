@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>線性迴歸｜模型實驗室</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/models.js"></script>
+  <script defer src="assets/learning.js"></script>
+  <script defer src="assets/lab.js"></script>
+</head>
+<body data-model="linear">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>模型實驗室</a>
+      <nav class="header-nav" aria-label="主要導覽"><a href="index.html#classification">分類模型</a><a href="index.html#regression">迴歸模型</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="detail-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="麵包屑"><a href="index.html">模型總覽</a><span aria-hidden="true">›</span><a href="index.html#regression">迴歸模型</a></nav>
+        <h1>線性迴歸</h1>
+        <p id="english-name" class="english-name"></p>
+        <p id="model-intro" class="detail-intro"></p>
+      </div>
+    </div>
+    <div class="container detail-content">
+      <section class="lab" aria-labelledby="lab-heading">
+        <div class="lab-heading"><div><h2 id="lab-heading">互動實驗</h2><p id="lab-instruction"></p></div><button class="button small" type="button" id="reset">重設</button></div>
+        <div class="lab-layout">
+          <div class="lab-figure">
+            <div class="canvas-wrap"><canvas id="plot" tabindex="0" aria-label="模型圖表。點擊圖表或用方向鍵移動待測樣本。">請啟用 JavaScript 以繪製模型圖表。</canvas></div>
+            <div class="plot-legend" id="plot-legend" aria-label="圖例"></div>
+            <p class="plot-help" id="plot-help"></p>
+          </div>
+          <aside class="lab-panel" aria-label="實驗控制">
+            <label class="control">
+              <span>資料分布</span>
+              <select id="dataset"></select>
+            </label>
+            <div id="parameters" class="parameters"></div>
+            <button class="button small resample" type="button" id="resample">重新抽樣 <span aria-hidden="true">↻</span></button>
+            <div class="results" id="results" aria-live="polite"></div>
+            <div id="coefficients" class="coefficients" hidden></div>
+          </aside>
+        </div>
+      </section>
+      <section class="explanation" aria-labelledby="theory-heading">
+        <div class="theory">
+          <h2 id="theory-heading">模型原理</h2>
+          <p id="principle"></p>
+          <div class="formula"><code id="formula"></code><p id="formula-note"></p></div>
+          <h3>運作方式</h3>
+          <ol id="steps" class="steps"></ol>
+        </div>
+        <div class="tradeoffs">
+          <section class="tradeoff advantage"><h3>優點</h3><ul id="advantages"></ul></section>
+          <section class="tradeoff limitation"><h3>缺點</h3><ul id="limitations"></ul></section>
+        </div>
+      </section>
+      <section class="code-section" aria-labelledby="code-heading">
+        <div class="code-intro"><h2 id="code-heading">Python 程式碼</h2><p id="code-description"></p></div>
+        <div class="code-box">
+          <div class="code-bar"><span>Python · scikit-learn</span><button class="button small" type="button" id="copy-code">複製程式碼</button></div>
+          <pre tabindex="0" aria-label="Python 範例程式碼"><code id="python-code"></code></pre>
+        </div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+      </section>
+      <nav class="model-navigation" id="model-navigation" aria-label="其他模型"></nav>
+      <noscript><p>請啟用 JavaScript 以查看模型說明和操作互動圖表。</p></noscript>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a href="index.html">模型實驗室</a><a href="#main">回到頁首 <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>

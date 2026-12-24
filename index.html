@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用互動圖表學習監督式學習。探索分類與迴歸的八種常見模型。">
+  <title>監督式學習｜模型實驗室</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/models.js"></script>
+  <script defer src="assets/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>模型實驗室</a>
+      <nav class="header-nav" aria-label="主要導覽"><a href="#classification">分類模型</a><a href="#regression">迴歸模型</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 機器學習互動教材</p>
+          <h1>監督式學習<span>模型實驗室</span></h1>
+          <p class="hero-description">模型如何從有答案的資料學會預測？動手調整參數，看懂分類的決策邊界與迴歸的擬合曲線。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#classification">探索分類模型 <span aria-hidden="true">↘</span></a>
+            <a class="button hero-secondary" href="#regression">探索迴歸模型 <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-plot hero-classification">
+            <div class="hero-plot-heading"><span class="plot-dot purple"></span><strong>分類</strong><span class="hero-plot-note">預測類別</span></div>
+            <canvas id="overview-classification" width="460" height="156" role="img" aria-label="紫色與青色樣本由一條斜向決策邊界分成兩群"></canvas>
+          </div>
+          <div class="hero-plot hero-regression">
+            <div class="hero-plot-heading"><span class="plot-dot teal"></span><strong>迴歸</strong><span class="hero-plot-note">預測連續數值</span></div>
+            <canvas id="overview-regression" width="460" height="156" role="img" aria-label="向上延伸的擬合直線穿過散佈的樣本點"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container catalog">
+      <section class="catalog-section" id="classification" aria-labelledby="classification-heading">
+        <div class="catalog-heading">
+          <div class="catalog-title"><span class="section-icon classification-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><h2 id="classification-heading">分類模型</h2><p>根據特徵，預測資料屬於哪個類別。</p></div></div>
+          <span class="catalog-count">5 個模型</span>
+        </div>
+        <div class="model-grid" id="classification-models"></div>
+      </section>
+      <section class="catalog-section" id="regression" aria-labelledby="regression-heading">
+        <div class="catalog-heading">
+          <div class="catalog-title"><span class="section-icon regression-icon" aria-hidden="true"><i></i><i></i><i></i></span><div><h2 id="regression-heading">迴歸模型</h2><p>根據特徵，預測可連續變動的數值。</p></div></div>
+          <span class="catalog-count">3 個模型</span>
+        </div>
+        <div class="model-grid" id="regression-models"></div>
+      </section>
+      <noscript><p>請啟用 JavaScript 以顯示模型清單和互動圖表。</p></noscript>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>模型實驗室</span><a href="#main">回到頁首 <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
